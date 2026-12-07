@@ -49,5 +49,5 @@ Dataset: [Titanic - Machine Learning from Disaster](https://www.kaggle.com/compe
 - Generating predictions for a Kaggle competition.
 
 ## Author
-MBA – Business Analytics Student
+Durgeshwari Patil
 
